@@ -1,0 +1,110 @@
+:root {
+  --bg-page: #fbfbfe;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f3f1fb;
+  --text-primary: #17152b;
+  --text-secondary: #5a5776;
+  --text-muted: #7f7c99;
+  --border-soft: rgba(23, 21, 43, 0.08);
+  --border-accent: rgba(108, 71, 255, 0.22);
+
+  --brand-violet: #6c47ff;
+  --brand-coral: #ff6b6b;
+  --brand-amber: #ff9f43;
+  --brand-teal: #10b981;
+
+  --gradient-hero: linear-gradient(135deg, #6c47ff 0%, #c048ff 48%, #ff6b6b 100%);
+  --gradient-soft: linear-gradient(135deg, rgba(108, 71, 255, 0.08), rgba(255, 107, 107, 0.08));
+  --shadow-sm: 0 4px 14px rgba(23, 21, 43, 0.05);
+  --shadow-md: 0 14px 34px rgba(23, 21, 43, 0.08);
+  --shadow-glow: 0 18px 44px rgba(108, 71, 255, 0.18);
+
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+
+  --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--text-primary);
+  background:
+    radial-gradient(circle at 12% 8%, rgba(108, 71, 255, 0.09), transparent 36%),
+    radial-gradient(circle at 88% 14%, rgba(255, 107, 107, 0.09), transparent 34%),
+    var(--bg-page);
+  min-height: 100vh;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.container {
+  width: min(1140px, 100% - 2rem);
+  margin-inline: auto;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1;
+  padding-bottom: 4rem;
+}
+
+.app-footer {
+  border-top: 1px solid var(--border-soft);
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(10px);
+  padding: 1.5rem 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}

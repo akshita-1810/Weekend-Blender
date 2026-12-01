@@ -1,0 +1,117 @@
+.partners-page {
+  padding-top: 2.2rem;
+}
+
+.partners-header {
+  max-width: 680px;
+  margin-bottom: 2rem;
+}
+
+.partners-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: var(--radius-pill);
+  background: var(--gradient-soft);
+  border: 1px solid var(--border-accent);
+  color: var(--brand-violet);
+  font-size: 0.84rem;
+  font-weight: 700;
+  margin-bottom: 0.9rem;
+}
+
+.partners-header h1 {
+  margin: 0 0 0.55rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 3.4vw, 2.55rem);
+  letter-spacing: -0.025em;
+}
+
+.partners-header p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.form-banner-error {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.9rem 1.15rem;
+  margin-bottom: 1.5rem;
+  border-radius: var(--radius-md);
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #b91c1c;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.partners-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.9rem;
+  margin-top: 1.75rem;
+}
+
+.btn-reset {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.82rem 1.25rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-soft);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 0.93rem;
+}
+
+.btn-reset:hover {
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+}
+
+.btn-blend {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.9rem 1.65rem;
+  border: none;
+  border-radius: var(--radius-pill);
+  background: var(--gradient-hero);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.98rem;
+  box-shadow: var(--shadow-glow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-blend:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 960px) {
+  .partners-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .partners-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .btn-reset,
+  .btn-blend {
+    justify-content: center;
+  }
+}

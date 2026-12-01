@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables (never commit real secrets)
+.env
+**/.env
+!.env.example
+!**/.env.example
+
+# Build outputs
+dist/
+build/
+*/dist/
+*/build/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Local development upload/fallback artifacts
+backend/uploads/
+backend/data/
+# Vercel local configuration
+.vercel/
+
+# Temporary files
+*.tmp
